@@ -43,6 +43,15 @@
     padding: 56px 20px 64px;
   }
   .hero .logo { width: min(460px, 86vw); height: auto; display: block; margin: 0 auto; }
+  .season {
+    display: inline-block;
+    margin: 6px auto 14px;
+    padding: 6px 16px;
+    border-radius: 999px;
+    background: rgba(254,250,239,.12);
+    border: 1px solid rgba(254,250,239,.4);
+    font-size: .95rem;
+  }
   .hero h1 {
     font-size: clamp(1.5rem, 4.2vw, 2.1rem);
     font-weight: 600;
@@ -125,6 +134,8 @@
 
 <header class="hero">
   <img class="logo" src="img/tend-logo.svg" alt="Tend" width="2048" height="682">
+  <p class="season" id="season">&#127876; This December: a Santa hat for every pet, and a cozy sweater when you work out 8 days.</p>
+  <script>if(new Date()>=new Date("2027-01-01T06:00:00Z")){var e=document.getElementById("season");if(e)e.remove();}</script>
   <h1>Get fit with your pet.</h1>
   <p class="lede">A fitness app with a companion that relies on your real-life workouts to thrive. Cardio or training, at your own pace.</p>
   <a class="store" href="https://apps.apple.com/app/apple-store/id6812633915?pt=129466652&amp;ct=site&amp;mt=8">
