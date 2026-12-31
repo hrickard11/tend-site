@@ -135,7 +135,7 @@
 <header class="hero">
   <img class="logo" src="img/tend-logo.svg" alt="Tend" width="2048" height="682">
   <p class="season" id="season">&#127876; December: a Santa hat for every pet. Work out 8 days for a cozy sweater.</p>
-  <script>if(new Date()>=new Date("2027-01-01T06:00:00Z")){var e=document.getElementById("season");if(e)e.remove();}</script>
+  <script>(function(){var e=document.getElementById("season"),n=new Date();if(!e)return;if(n>=new Date("2027-02-01T06:00:00Z"))e.remove();else if(n>=new Date("2027-01-01T06:00:00Z"))e.textContent="\uD83C\uDF89 January: work out on 8 days and your pet earns the party hat.";})();</script>
   <h1>Get fit with your pet.</h1>
   <p class="lede">A fitness app with a companion that relies on your real-life workouts to thrive. Cardio or training, at your own pace.</p>
   <a class="store" href="https://apps.apple.com/app/apple-store/id6812633915?pt=129466652&amp;ct=site&amp;mt=8">
